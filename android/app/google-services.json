@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748194637660",
+    "project_id": "sphq-ded0e",
+    "storage_bucket": "sphq-ded0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748194637660:android:d13c826f39675fd0848399",
+        "android_client_info": {
+          "package_name": "com.hospital.hospital_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAagPEm95COrmbueALRXxZrA34E1TafECk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
